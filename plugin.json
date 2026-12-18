@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-thumbnail-maker",
-  "homepage": "https://github.com/vbc-official/ai-thumbnail-maker",
+  "homepage": "https://github.com/vbc-official",
   "description": "Design high-CTR YouTube and video thumbnails using focal contrast, curiosity gaps, and 3-word text. Thiết kế ảnh thu nhỏ YouTube và video tỷ lệ nhấp cao với bố cục tương phản mạnh. Target: YouTubers, Video Creators / Nhà sáng tạo YouTube, Video.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
