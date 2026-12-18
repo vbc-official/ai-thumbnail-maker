@@ -1,7 +1,7 @@
 ---
 name: ai-thumbnail-maker
 description: >-
-  Use when applying AI Thumbnail Maker: Design high-CTR YouTube and video thumbnails using focal contrast, curiosity gaps, and 3-word text. Thiết kế ảnh thu nhỏ YouTube và video tỷ lệ nhấp cao với bố cục tương phản mạnh.
+  Use when you need to design high-CTR YouTube and video thumbnails using focal contrast, curiosity gaps, and 3-word text | Kích hoạt khi cần thiết kế ảnh thu nhỏ YouTube và video tỷ lệ nhấp cao với bố cục tương phản mạnh.
 ---
 
 # AI Thumbnail Maker
